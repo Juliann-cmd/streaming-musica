@@ -1,0 +1,25 @@
+# Compiled class files
+out/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
